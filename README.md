@@ -128,7 +128,7 @@ EGNN-binding-affinity/
 ## Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/EGNN-binding-affinity
+git clone https://github.com/dhruv0rathore/EGNN-for-protein-ligand-binding
 cd EGNN-binding-affinity
 pip install -r requirements.txt
 ```
@@ -179,8 +179,8 @@ If you find this useful, feel free to cite:
   title     = {Protein–Ligand Binding Affinity Prediction with E(n)-Equivariant Graph Neural Networks},
   year      = {2025},
   publisher = {GitHub},
-  url       = {https://github.com/YOUR_USERNAME/EGNN-binding-affinity}
-}
+  url       = {https://github.com/dhruv0rathore/EGNN-for-protein-ligand-binding}
+
 ```
 
 ---
