@@ -23,14 +23,16 @@ Classical docking tools like AutoDock Vina use hand-crafted, static scoring func
 The key architectural property is **SE(3)-equivariance** — the model's predictions are invariant to how you orient the molecule in 3D space, which is a hard physical requirement that naive GNNs don't satisfy. The EGNN satisfies this by construction, updating both node feature vectors *and* atomic coordinates simultaneously during message passing.
 
 <!-- FIGURE: pipeline overview -->
-> 📌 **`figures/pipeline.png`** — Insert Figure 3.1 here: the full data pipeline from PDB file → PyTorch Geometric graph.
+<img width="940" height="49" alt="image" src="https://github.com/user-attachments/assets/96dfee8a-a1e8-4ca1-9e5b-edc54ec99318" />
+
 
 ---
 
 ## Architecture
 
 <!-- FIGURE: model architecture -->
-> 📌 **`figures/architecture.png`** — Insert Figure 3.2 here: EGNN architecture with separate protein/ligand pooling.
+<img width="646" height="1346" alt="image" src="https://github.com/user-attachments/assets/78ba3129-2fb7-45ed-85a4-34cb304bc12b" />
+
 
 The model has three components:
 
@@ -75,17 +77,19 @@ The coordinate update is a weighted sum of displacement vectors — equivariant 
 Training ran for **48 epochs** with the best checkpoint saved at **epoch 28** (val_loss = 1.5688).
 
 <!-- FIGURE: training curves -->
-> 📌 **`figures/training_curves.png`** — Insert Figure 4.1 here: training and validation loss curves over 48 epochs.
+<img width="940" height="258" alt="image" src="https://github.com/user-attachments/assets/d76d60e8-23f6-46b6-a08b-42e515bfef07" />
+
 
 ---
 
 ## Results
 
 <!-- FIGURE: scatter plot -->
-> 📌 **`figures/scatter_plot.png`** — Insert Figure 4.2 here: predicted vs. experimental pKd scatter plot on the 45-complex test set (R = 0.728).
+<img width="774" height="775" alt="image" src="https://github.com/user-attachments/assets/378c0ff9-486a-4dad-a318-6330210944e5" />
+
 
 <!-- FIGURE: error distribution -->
-> 📌 **`figures/error_dist.png`** — Insert Figure 4.3 here: EGNN vs. AutoDock Vina error distribution comparison on 30 shared complexes.
+<img width="877" height="778" alt="image" src="https://github.com/user-attachments/assets/8db5df11-abf5-4d99-8d58-979b9e762774" />
 
 ### Case Studies
 
